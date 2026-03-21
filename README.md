@@ -1,2 +1,3 @@
-# ultra-security-scanner-v42n
-Automated issue comment bot repository
+# Ultra Security Scanner V42N
+
+Automated issue comment bot repository.
